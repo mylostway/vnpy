@@ -1,0 +1,1 @@
+增加了脚本vnpy_env.ps1(for windows)和vnpy_env.sh(for linux)（AI实现），用于安装python环境和独立部署。按需执行这两个脚本即可安装好依赖到项目目录内，是独立python环境，不影响系统环境。
